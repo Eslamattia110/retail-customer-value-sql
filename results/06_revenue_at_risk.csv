@@ -1,0 +1,4 @@
+status,customers,lifetime_revenue,spend_in_last_year_of_buying
+active (0-90 days),973,11958724.44,6607314.29
+dormant (180+ days),114,989205.49,908381.0
+slipping (91-180 days),93,535328.29,331128.92

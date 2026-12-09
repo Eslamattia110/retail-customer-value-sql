@@ -1,0 +1,3 @@
+buyer_type,customers,pct_of_customers,revenue,pct_of_revenue,avg_lifetime_revenue
+1 order,1618,27.65,563777.04,3.23,348.44
+2+ orders,4234,72.35,16871418.74,96.77,3984.75

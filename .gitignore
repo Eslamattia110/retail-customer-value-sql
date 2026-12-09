@@ -1,0 +1,6 @@
+# raw data is downloaded by scripts/load_data.py, not committed
+data/*.zip
+data/*.xlsx
+data/*.csv
+retail.duckdb
+__pycache__/

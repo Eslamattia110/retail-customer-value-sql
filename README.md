@@ -48,7 +48,7 @@ this analysis is calculated on the £17.4M that can be attributed, and says so.
 
 ### 1. Revenue is extremely concentrated
 
-![Revenue concentration by customer percentile](charts/02_revenue_concentration.png)
+![Revenue concentration by customer percentile](https://github.com/user-attachments/assets/59b42ea0-0c80-4ab9-b015-2b5431f2a730)
 
 | Customer group | Customers | Share of revenue |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ target ("we grew customers 5%") says nothing about revenue.
 - The 72.3% who bought two or more times produced **96.8%** of revenue, at an average
   lifetime value of £3,985 against £348 for one-time buyers.
 
-![Cohort retention](charts/03_cohort_retention.png)
+![Cohort retention](https://github.com/user-attachments/assets/b9f27465-d581-4b92-bbd4-97a04668961b)
 
 Cohort retention (grouping customers by the month of their first order) shows the same
 thing from the other side: on average only **21% of a month's new customers order again
@@ -85,7 +85,7 @@ seasonal peak below: customers acquired in the run-up to Christmas come back for
 
 ### 3. 114 of the best customers have already gone quiet
 
-![High-value customers by recency](charts/05_dormant_customers.png)
+![High-value customers by recency](https://github.com/user-attachments/assets/7219546f-8475-469e-b3f4-d7102540380d)
 
 Taking the top 20% of customers by lifetime revenue (1,180 accounts, £13.5M) and measuring
 recency against the last day in the data (9 Dec 2011):
@@ -148,7 +148,7 @@ scripts/load_data.py          download the dataset from UCI and build the CSV
 scripts/run_analysis.py       run every query, write results/*.csv
 scripts/make_charts.py        build the charts from those results
 results/                      query output, one CSV per question
-charts/                       the five charts used above
+charts/                       the charts used in this README
 data/README.md                dataset documentation
 ```
 
